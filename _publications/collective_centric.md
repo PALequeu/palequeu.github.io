@@ -4,8 +4,8 @@ collection: publications
 category: preprints
 permalink: /publication/collective_centric
 excerpt: "[Preprint](https://arxiv.org/abs/2609.02990) -  Designed a new evaluation paradigm for preference inference and showed that recommender systems strongly distort the opinion landscape despite showing good results on standard metrics such as accuracy."
-date: 2026-09-02
-venue: 'preprint'
+date: 2027-02-01
+venue: 'AAAI'
 slidesurl: #'https://palequeu.github.io/files/slides1.pdf'
 paperurl: 'https://palequeu.github.io/files/collective_centric.pdf'
 bibtexurl: # 'https://palequeu.github.io/files/GDN-CC.bib'
